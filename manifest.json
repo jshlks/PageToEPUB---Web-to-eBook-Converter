@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "PageToEPUB",
+  "version": "1.0.0",
+  "description": "Convert web pages to EPUB format entirely in the browser",
+  "author": "jshlks",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "PageToEPUB - Convert to EPUB",
+    "default_icon": {
+      "48": "icons/icon-48.png",
+      "96": "icons/icon-96.png"
+    }
+  },
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "pagetoepub@jshlks.dev",
+      "strict_min_version": "109.0"
+    }
+  }
+}
